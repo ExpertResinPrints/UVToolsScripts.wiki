@@ -1,0 +1,19 @@
+# Elephant's Foot
+
+Elephant's foot on 3d resin printers is characterized as an increase in size where a printed part is attached to the build plate.  Two primary causes of elephant's foot are:
+* insufficient wait times prior to exposing the resin 
+* longer duration exposures for the bottom layers
+
+Time is needed for the build plate to settle into its equilibrium position due to large viscous forces associated with squeezing resin from between the build plate and the resin vat film.  If the wait time is not long enough, resin will cure as it continues to move.  This bulk movement of curing material is usually the largest contributor to elephant's foot.
+
+Longer exposure times for bottom and transition layers also leads to elephants foot.  Light traveling through resin can scatter to areas outside of the intended areas.  The longer the exposure, the more likely resin outside of the targeted area will receive a dose of light high enough to solidify.
+
+The "ScriptElephantsFootDimming" script is intended to address elephant's foot caused by the longer exposure times of the bottom and transition layers.
+
+# Matching Light Bleed of Bottom Layers to that in Normal Layers
+
+Resin solidifies when it absorbs a certain minimum dose of UV light.  The Beer-Lambert law suggests that light will attenuate exponentially through the material.  As a result, doubling the exposure time of UV-light directed into resin will not double the thickness of the cured material, just as halving the exposure time will not reduce the thickness of the cured material in half.  The best chance of reducing elephant's foot caused by light bleed is to match the effective exposure at the boundary of objects of bottom layers to the exposure of normal layers.  
+
+Effective exposure can be reduced at model walls by dimming pixels.  The thickness of elephant's foot on a printed part can be used to estimate how many pixels should be dimmed.  Take the added thickness caused by the elephant's foot and divide it by the printers pixel size to get the minimum number of pixels which should be dimmed.
+
+
