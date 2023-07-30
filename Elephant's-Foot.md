@@ -25,4 +25,6 @@ Open a sliced file in UVTools and open the Scripting window under Tools. After l
 
 ![Script ElephantsFootDimming result2 annotated](https://github.com/ExpertResinPrints/UVToolsScripts/assets/140925121/f2b2d66a-e7ec-4851-9a2b-11624e9903ed)
 
+# Benefits
 
+By dimming model wall pixels to compensate for elephant's foot caused by the mismatched exposure between bottom layers and normal layers, a more dimensionally accurate print is made.   Other methods commonly erode walls to the point where details are lost, and the outcome is sensitive to the amount of erosion chosen.  Dimming model walls instead of eroding walls is more fault tolerant.  The user can often make model walls thicker than necessary will little consequence.
