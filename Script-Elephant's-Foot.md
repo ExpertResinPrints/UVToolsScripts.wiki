@@ -18,9 +18,11 @@ Effective exposure can be reduced at model walls by dimming pixels.  The thickne
 
 # Dimming Model Walls
 
-Open a sliced file in UVTools and open the Scripting window under Tools. After loading the "ScriptElephantsFootDimming" script, model wall thickness must be chosen.  On a Saturn 2 8K printer with Siraya Tech Fast Navy Gray resin, a wall thickness of 10 pixels works well.  The user selected wall exposure is preset to be the exposure time of normal layers.  Effective wall exposures is limited by code to be a minimum of 10% of the modified layer's exposure.  By default a toggle switch is activated to automatically apply changes to bottom and transition layers.  If the toggle switch is left active, the "layer range selector" range will be ignored.  To improve adhesion between pixels of varying cure states, the selection to use a dimming gradient is automatically activated.  The gradient size can be modified, but is limited in code to never be more than half the total wall thickness.  Once all selections have been made, run the script.
+Open a sliced file in UVTools and open the Scripting window under Tools. After loading the "ScriptElephantsFootDimming" script, model wall thickness must be chosen.  On a Saturn 2 8K printer with Siraya Tech Fast Navy Gray resin, a wall thickness of 10 pixels works well.  The user selected wall exposure defaults to the exposure of normal layers.  The script will never dim a pixel more than 90% .  A toggle switch is automatically activated to apply changes to bottom and transition layers.  If the toggle switch is left active, the "layer range selector" range will be ignored.  To improve adhesion between pixels of varying cure states, the selection to use a dimming gradient is automatically activated.  The gradient size can be modified, but is limited in code to never be more than half the total wall thickness.  Once all selections have been made, run the script.
 
 ![Script ElephantsFootDimming settings](https://github.com/ExpertResinPrints/UVToolsScripts/assets/140925121/9cde681e-c69e-48ee-b3ca-7f513f825197)
 
+
+![Script ElephantsFootDimming result2 annotated](https://github.com/ExpertResinPrints/UVToolsScripts/assets/140925121/f2b2d66a-e7ec-4851-9a2b-11624e9903ed)
 
 
