@@ -8,9 +8,11 @@ The script "ScriptExposureFinderByGrid" for UVTools was written to simplify the 
 
 Drop your favorite calibration file into your preferred Slicing software multiple times.  Arrange the duplicate objects into a grid pattern on your build plate where each cell will be assigned a different exposure.  Given a build plate size of 219mm x 123mm, a grid of 4 by 2 works well to test 8 different exposure times.  Once the objects are arranged in a grid pattern, slice the file.
 
+![Script Arrange Objects for Slicing](https://github.com/ExpertResinPrints/UVToolsScripts/assets/140925121/db40e661-54e2-422c-b9a4-49fc058383b5)
+
 Bring the sliced file into UVTools and open the Scripting window under Tools. After loading the script, the grid size in the x and y directions should be updated to match the grid pattern used when the sliced file was generated.  The exposures which will be tested need to entered as a comma separated list.  In the "Layer range selector" choose "Normal layers" then run the script.  Pixel dimming will have been applied to each grid area to result in an effective exposure chosen by the user.  the file can then be saved for printing on the desired printer.
 
-![image](https://github.com/ExpertResinPrints/UVToolsScripts/assets/140925121/cadae4b1-c640-4384-b249-3602a8804913)
+![Uploading Script ExposureFinderByGrid settings.png…]()
 
 # Benefits
 
