@@ -4,7 +4,7 @@ Elephant's foot on 3d resin printers is characterized as an increase in size whe
 * insufficient wait times prior to exposing the resin 
 * longer duration exposures for bottom layers
 
-Time is needed for the build plate to settle into its equilibrium position due to large viscous forces associated with squeezing resin from between the build plate and the resin vat film.  If the wait time is not long enough, resin will cure as it continues to move.  This bulk movement of curing material is usually the largest contributor to elephant's foot.
+Time is needed for the build plate to settle into its equilibrium position due to large viscous forces associated with squeezing resin from between the build plate and the resin vat film.  If the wait time is not long enough, resin will cure as it continues to move.  This bulk movement of curing material is usually the largest contributor to elephant's foot.  This contributor is easily fixed with longer wait times.
 
 Longer exposure times for bottom and transition layers also leads to elephants foot.  Light traveling through resin can scatter to areas outside of the intended target.  The longer the exposure, the more likely resin outside of the targeted area will receive a dose of light high enough to solidify.
 
