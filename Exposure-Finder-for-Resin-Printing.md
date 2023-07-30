@@ -12,7 +12,7 @@ Drop your favorite calibration file into your preferred Slicing software multipl
 
 Bring the sliced file into UVTools and open the Scripting window under Tools. After loading the script, the grid size in the x and y directions should be updated to match the grid pattern used when the sliced file was generated.  The exposures which will be tested need to entered as a comma separated list.  In the "Layer range selector" choose "Normal layers" then run the script.  Pixel dimming will have been applied to each grid area to result in an effective exposure chosen by the user.  the file can then be saved for printing on the desired printer.
 
-![Uploading Script ExposureFinderByGrid settings.png…]()
+![Script ExposureFinderByGrid settings](https://github.com/ExpertResinPrints/UVToolsScripts/assets/140925121/d39496ba-1d71-4579-8d22-3ff1543fd037)
 
 # Benefits
 
